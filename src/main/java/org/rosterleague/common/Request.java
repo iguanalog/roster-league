@@ -55,6 +55,10 @@ public interface Request {
 
     TeamDetails getTeam(String teamId);
 
+    Integer getTotalScoreOfTeam(String teamId);
+
+    List<LeaderboardEntryDetails> getLeaderboard(String leagueId);
+
     List<TeamDetails> getTeamsOfLeague(String leagueId);
 
     void removeLeague(String leagueId);
@@ -62,6 +66,12 @@ public interface Request {
     void removePlayer(String playerId);
 
     void removeTeam(String teamId);
+
+    void addMatch(MatchDetails matchDetails);
+
+
+
+    List<MatchDetails> getMatchesOfTeam(String teamId);
 
     void clearAllEntities();
 }
